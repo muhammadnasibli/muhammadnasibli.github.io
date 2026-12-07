@@ -834,6 +834,184 @@
           </details>
         </article>
 
+        <article class="project" aria-labelledby="clean-title" style="margin-top: 32px;">
+          <div class="project-overview">
+            <div class="project-preview">
+              <span class="preview-label">Project snapshot</span>
+
+              <h3>Data Cleaning in R</h3>
+
+              <div class="metrics">
+                <div class="metric">
+                  <span>Raw data</span>
+                  <strong>1 text column</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Cleaned data</span>
+                  <strong>4 columns</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Date format</span>
+                  <strong>YYYY-MM-DD</strong>
+                </div>
+              </div>
+
+              <p class="period">
+                Data cleaning in R
+              </p>
+            </div>
+
+            <div class="project-content">
+              <p class="eyebrow">Featured project · R</p>
+
+              <h3 id="clean-title">Data Cleaning in R</h3>
+
+              <p>
+                Cleaned a raw text column that mixed time, date,
+                weekday and energy readings, and split it into four
+                structured columns ready for analysis.
+              </p>
+
+              <div class="tags" aria-label="Project topics">
+                <span class="tag">R</span>
+                <span class="tag">Data Cleaning</span>
+                <span class="tag">gsub</span>
+                <span class="tag">substr</span>
+                <span class="tag">lubridate</span>
+                <span class="tag">DataExplorer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-section">
+            <h3 class="dashboard-heading">Before and after</h3>
+
+            <figure class="dashboard-figure">
+              <a
+                href="before_after_data_cleaning.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the before and after image in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="before_after_data_cleaning.png"
+                  alt="Before and after comparison: a single raw text column on top and the cleaned four-column table below."
+                  loading="lazy"
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                Raw data compared with cleaned data (first 10 rows).
+                Click the image to view it in full size.
+              </figcaption>
+            </figure>
+
+            <figure class="dashboard-figure" style="margin-top: 24px;">
+              <a
+                href="rawdata.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the raw data screenshot in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="rawdata.png"
+                  alt="Raw data in R: a single column X1 with text such as '3 PM Mon 24th-Mar-2014___0.384 kwh', including underscores and inconsistent spacing and date formats."
+                  loading="lazy"
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                Before: one text column with underscores, inconsistent
+                spacing, and mixed date formats.
+              </figcaption>
+            </figure>
+
+            <figure class="dashboard-figure" style="margin-top: 24px;">
+              <a
+                href="afterdatacleaning.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the cleaned data screenshot in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="afterdatacleaning.png"
+                  alt="Cleaned data in R with four columns: saat, tarix, həftə_günü and enerji_sərfiyyatı."
+                  loading="lazy"
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                After: four columns for time, date, weekday, and
+                energy use.
+              </figcaption>
+            </figure>
+          </div>
+
+          <details>
+            <summary>
+              View cleaning steps
+            </summary>
+
+            <div class="case-study">
+              <h4>Problem</h4>
+
+              <p>
+                Each record was stored as one text string combining
+                the time, date, weekday, and energy reading, with
+                stray underscores, inconsistent spacing, ordinal
+                suffixes (24th, 23rd), and some rows missing the
+                weekday.
+              </p>
+
+              <h4>What I did</h4>
+
+              <ul>
+                <li>
+                  Removed unwanted characters and spaces with
+                  <strong>gsub()</strong>.
+                </li>
+
+                <li>
+                  Split the text into separate fields with
+                  <strong>substr()</strong>.
+                </li>
+
+                <li>
+                  Converted the date text to a proper date with
+                  <strong>dmy()</strong>.
+                </li>
+
+                <li>
+                  Checked for missing values with
+                  <strong>plot_missing()</strong>. NA values made up
+                  a very small share of the data, so I removed them
+                  with <strong>na.omit()</strong>.
+                </li>
+
+                <li>
+                  Renamed the columns to
+                  <strong>saat, tarix, həftə_günü</strong> and
+                  <strong>enerji_sərfiyyatı</strong>.
+                </li>
+              </ul>
+
+              <h4>Result</h4>
+
+              <p>
+                A clean four-column table with dates in
+                <strong>YYYY-MM-DD</strong> format and a weekday
+                shown for every row, including rows where the raw
+                text had none.
+              </p>
+            </div>
+          </details>
+        </article>
+
         <article class="project" aria-labelledby="olist-title" style="margin-top: 32px;">
           <div class="project-overview">
             <div class="project-preview">
