@@ -834,6 +834,141 @@
           </details>
         </article>
 
+        <article class="project" aria-labelledby="clean-title" style="margin-top: 32px;">
+          <div class="project-overview">
+            <div class="project-preview">
+              <span class="preview-label">Project snapshot</span>
+
+              <h3>Energy Data Cleaning</h3>
+
+              <div class="metrics">
+                <div class="metric">
+                  <span>Raw data</span>
+                  <strong>1 text column</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Cleaned data</span>
+                  <strong>4 columns</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Date format</span>
+                  <strong>YYYY-MM-DD</strong>
+                </div>
+              </div>
+
+              <p class="period">
+                Data cleaning in R
+              </p>
+            </div>
+
+            <div class="project-content">
+              <p class="eyebrow">Featured project · R</p>
+
+              <h3 id="clean-title">Energy Consumption Data Cleaning</h3>
+
+              <p>
+                Cleaned a raw text column that mixed time, date,
+                weekday and energy readings, and split it into four
+                structured columns ready for analysis.
+              </p>
+
+              <div class="tags" aria-label="Project topics">
+                <span class="tag">R</span>
+                <span class="tag">Data Cleaning</span>
+                <span class="tag">gsub</span>
+                <span class="tag">substr</span>
+                <span class="tag">lubridate</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-section">
+            <h3 class="dashboard-heading">Before and after</h3>
+
+            <figure class="dashboard-figure">
+              <img
+                class="dashboard-image"
+                src="rawdata.jpg"
+                alt="Raw data in R: a single column X1 with text such as '3 PM Mon 24th-Mar-2014___0.384 kwh', including underscores and inconsistent spacing and date formats."
+                loading="lazy"
+              >
+
+              <figcaption class="dashboard-caption">
+                Before: one text column with underscores, inconsistent
+                spacing, and mixed date formats.
+              </figcaption>
+            </figure>
+
+            <figure class="dashboard-figure" style="margin-top: 24px;">
+              <img
+                class="dashboard-image"
+                src="afterdatacleaning.jpg"
+                alt="Cleaned data in R with four columns: saat, tarix, həftə_günü and enerji_sərfiyyatı."
+                loading="lazy"
+              >
+
+              <figcaption class="dashboard-caption">
+                After: four columns for time, date, weekday, and
+                energy use.
+              </figcaption>
+            </figure>
+          </div>
+
+          <details>
+            <summary>
+              View cleaning steps
+            </summary>
+
+            <div class="case-study">
+              <h4>Problem</h4>
+
+              <p>
+                Each record was stored as one text string combining
+                the time, date, weekday, and energy reading, with
+                stray underscores, inconsistent spacing, ordinal
+                suffixes (24th, 23rd), and some rows missing the
+                weekday.
+              </p>
+
+              <h4>What I did</h4>
+
+              <ul>
+                <li>
+                  Removed unwanted characters and spaces with
+                  <strong>gsub()</strong>.
+                </li>
+
+                <li>
+                  Split the text into separate fields with
+                  <strong>substr()</strong>.
+                </li>
+
+                <li>
+                  Converted the date text to a proper date with
+                  <strong>dmy()</strong>.
+                </li>
+
+                <li>
+                  Renamed the columns to
+                  <strong>saat, tarix, həftə_günü</strong> and
+                  <strong>enerji_sərfiyyatı</strong>.
+                </li>
+              </ul>
+
+              <h4>Result</h4>
+
+              <p>
+                A clean four-column table with dates in
+                <strong>YYYY-MM-DD</strong> format and a weekday
+                shown for every row, including rows where the raw
+                text had none.
+              </p>
+            </div>
+          </details>
+        </article>
+
         <article class="project" aria-labelledby="olist-title" style="margin-top: 32px;">
           <div class="project-overview">
             <div class="project-preview">
@@ -893,533 +1028,4 @@
               </p>
 
               <div class="tags" aria-label="Project topics">
-                <span class="tag">R</span>
-                <span class="tag">SQL</span>
-                <span class="tag">Tableau</span>
-                <span class="tag">Data Preparation</span>
-                <span class="tag">Data Visualization</span>
-                <span class="tag">Sales Analysis</span>
-              </div>
-
-              <div class="buttons">
-                <a
-                  class="button"
-                  href="https://public.tableau.com/app/profile/muhammed.nesibli/viz/OlistSalesDeliveryOverview2017/Dashboard1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Open Interactive Dashboard
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-
-              <p class="link-note">
-                Opens Tableau Public in a new tab.
-              </p>
-            </div>
-          </div>
-
-          <div class="dashboard-section">
-            <h3 class="dashboard-heading">
-              Dashboard preview
-            </h3>
-
-            <figure class="dashboard-figure">
-              <a
-                href="Olist%20Dashboard%20Image.png"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the Olist dashboard image in full size in a new tab"
-              >
-                <img
-                  class="dashboard-image"
-                  src="Olist%20Dashboard%20Image.png"
-                  alt="Olist sales and delivery dashboard for January to August 2017, showing sales KPIs, monthly sales trends, sales by state, and delivery performance."
-                  loading="lazy"
-                >
-              </a>
-
-              <figcaption class="dashboard-caption">
-                January–August 2017 · Static preview.
-                Click the image to view it in full size in a new tab,
-                or use the button above to explore the interactive
-                dashboard.
-              </figcaption>
-            </figure>
-          </div>
-
-          <details>
-            <summary>
-              View project details and findings
-            </summary>
-
-            <div class="case-study">
-              <h4>Business question</h4>
-
-              <p>
-                How did sales vary across the selected months and
-                states, and how frequently did delivered orders
-                arrive later than estimated?
-              </p>
-
-              <h4>About the data</h4>
-
-              <p>
-                The project uses the
-                <strong>Brazilian E-Commerce Public Dataset by
-                Olist</strong>, a <strong>real, anonymised</strong>
-                open dataset published on Kaggle. It contains
-                information on roughly
-                <strong>100,000 orders from 2016 to 2018</strong>
-                placed at multiple marketplaces in Brazil.
-              </p>
-
-              <p>
-                Each order can be viewed from several angles: order
-                status, product price, payment, freight, delivery
-                dates, customer location, product attributes, and
-                customer reviews. The data is split across several
-                related tables, such as orders, order items,
-                customers, and products.
-              </p>
-
-              <p>
-                <strong>Source:</strong>
-                <a
-                  href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Kaggle — Brazilian E-Commerce Public Dataset by
-                  Olist
-                </a>
-                (provided by Olist, licensed under CC BY-NC-SA 4.0,
-                used here for non-commercial portfolio purposes).
-              </p>
-
-              <h4>Data Preparation · R & SQL</h4>
-
-              <div class="preparation-note">
-                <p>
-                  Before building the Tableau dashboard, I used
-                  <strong>SQL within R</strong> to query and prepare
-                  the data for analysis. I focused on
-                  <strong>delivered orders</strong> and defined
-                  consistent sales and delivery metrics.
-                </p>
-
-                <p>
-                  Product sales were calculated
-                  <strong>excluding freight</strong>.
-                  Orders with unknown delivery dates were
-                  <strong>retained in the total order count</strong>
-                  but excluded from the
-                  <strong>late-delivery calculation</strong>.
-                  The prepared dataset was then exported for
-                  visualization in Tableau.
-                </p>
-              </div>
-
-              <h4>Dashboard scope</h4>
-
-              <p>
-                The analysis focuses on delivered orders placed
-                between January 1 and August 31, 2017. All dashboard
-                charts and KPIs use the same selected period.
-              </p>
-
-              <h4>Key findings</h4>
-
-              <ul>
-                <li>
-                  Monthly sales increased overall, rising from
-                  <strong>approximately 112K in January</strong> to
-                  <strong>543K in August</strong>, with declines
-                  in April and June.
-                </li>
-
-                <li>
-                  <strong>SP</strong> had the highest sales among
-                  the displayed states, followed by
-                  <strong>RJ and MG</strong>.
-                </li>
-
-                <li>
-                  Of <strong>21,931 delivered orders</strong>,
-                  <strong>21,162 were on time</strong>,
-                  <strong>768 were late</strong>, and
-                  <strong>one had an unknown delivery date</strong>.
-                  The late delivery rate was <strong>3.50%</strong>.
-                </li>
-              </ul>
-
-              <h4>Metric definitions</h4>
-
-              <ul>
-                <li>
-                  <strong>Total Sales:</strong>
-                  Sum of product prices for delivered orders in
-                  the selected purchase period, excluding freight.
-                </li>
-
-                <li>
-                  <strong>Delivered Orders:</strong>
-                  Number of unique delivered orders placed during
-                  the selected period.
-                </li>
-
-                <li>
-                  <strong>Late Delivery Rate:</strong>
-                  Late orders divided by delivered orders with
-                  known delivery dates. Orders with unknown
-                  delivery dates are excluded from the denominator.
-                </li>
-              </ul>
-            </div>
-          </details>
-        </article>
-
-        <article class="project" aria-labelledby="vg-title" style="margin-top: 32px;">
-          <div class="project-overview">
-            <div class="project-preview">
-              <span class="preview-label">Project snapshot</span>
-
-              <h3>Video Game Sales Explorer</h3>
-
-              <div class="metrics">
-                <div class="metric">
-                  <span>Total sales · millions of copies</span>
-                  <strong>2,165.65</strong>
-                </div>
-
-                <div class="metric">
-                  <span>Top genre</span>
-                  <strong>Action</strong>
-                </div>
-
-                <div class="metric">
-                  <span>Peak release year</span>
-                  <strong>2005</strong>
-                </div>
-              </div>
-
-              <p class="period">
-                Selected release period: 2000–2005
-              </p>
-            </div>
-
-            <div class="project-content">
-              <p class="eyebrow">Featured project · Tableau</p>
-
-              <h3 id="vg-title">Video Game Sales Analysis</h3>
-
-              <p>
-                An interactive dashboard exploring global video game
-                sales by release year, genre, and region. Select a
-                genre to filter the charts.
-              </p>
-
-              <p class="data-line">
-                <strong>Data:</strong>
-                <a
-                  href="https://www.kaggle.com/datasets/gregorut/videogamesales"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >Video Game Sales (Kaggle)</a>
-                — games with more than 100,000 copies sold,
-                scraped from VGChartz. Sales are in millions of copies.
-              </p>
-
-              <div class="tags" aria-label="Project topics">
-                <span class="tag">Tableau</span>
-                <span class="tag">Data Visualization</span>
-                <span class="tag">Sales Analysis</span>
-              </div>
-
-              <div class="buttons">
-                <a
-                  class="button"
-                  href="https://public.tableau.com/app/profile/muhammed.nesibli/viz/VideoGameSalesExplorer/Dashboard1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Open Interactive Dashboard
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-
-              <p class="link-note">Opens Tableau Public in a new tab.</p>
-            </div>
-          </div>
-
-          <div class="dashboard-section">
-            <h3 class="dashboard-heading">Dashboard preview</h3>
-
-            <figure class="dashboard-figure">
-              <a
-                href="VideoGameSalesExplorer.png"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the video game dashboard image in full size in a new tab"
-              >
-                <img
-                  class="dashboard-image"
-                  src="VideoGameSalesExplorer.png"
-                  alt="Video game sales dashboard for 2000 to 2005, showing sales by release year, genre, and region."
-                  loading="lazy"
-                >
-              </a>
-
-              <figcaption class="dashboard-caption">
-                2000–2005 · Static preview. Click the image to view it
-                in full size, or use the button above to explore the
-                interactive dashboard.
-              </figcaption>
-            </figure>
-          </div>
-
-          <details>
-            <summary>
-              View project details and findings
-            </summary>
-
-            <div class="case-study">
-              <h4>Business question</h4>
-
-              <p>
-                How did video game sales change across release
-                years from 2000 to 2005, which genres sold the
-                most, and which region contributed the largest
-                share of those sales?
-              </p>
-
-              <h4>About the data</h4>
-
-              <p>
-                The project uses the
-                <strong>Video Game Sales</strong> dataset published
-                on Kaggle. It lists games that sold more than
-                <strong>100,000 copies</strong>, based on data
-                scraped from <strong>VGChartz</strong>.
-              </p>
-
-              <p>
-                Each game is described by its name, platform,
-                release year, genre, and publisher. Sales are given
-                in <strong>millions of copies</strong> for North
-                America, Europe, Japan, other regions, and
-                worldwide.
-              </p>
-
-              <p>
-                <strong>Source:</strong>
-                <a
-                  href="https://www.kaggle.com/datasets/gregorut/videogamesales"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Kaggle — Video Game Sales
-                </a>
-                (used here for non-commercial portfolio purposes).
-              </p>
-
-              <h4>What I did in Tableau</h4>
-
-              <div class="preparation-note">
-                <p>
-                  I connected the dataset to
-                  <strong>Tableau</strong> and checked the release
-                  years and the number of game records in each year
-                  before choosing the period to analyse.
-                </p>
-
-                <p>
-                  I then built a dashboard with
-                  <strong>three linked views</strong>: sales by
-                  release year, sales by genre, and sales by region.
-                  A <strong>genre filter</strong> lets the viewer
-                  explore how each genre changes the other charts.
-                </p>
-              </div>
-
-              <h4>Dashboard scope</h4>
-
-              <p>
-                The analysis focuses on games released between
-                <strong>2000 and 2005</strong>. All charts and KPIs
-                use the same release-year selection. Games with an
-                unknown release year cannot appear in the year-based
-                views.
-              </p>
-
-              <h4>Key findings</h4>
-
-              <ul>
-                <li>
-                  Total sales across the period were
-                  <strong>2,165.65 million copies</strong>.
-                </li>
-
-                <li>
-                  Sales by release year rose from
-                  <strong>201.56 million in 2000</strong> to
-                  <strong>459.94 million in 2005</strong>, with a
-                  dip to <strong>357.85 million in 2003</strong>.
-                </li>
-
-                <li>
-                  <strong>Action</strong> had the highest sales
-                  among genres, with about
-                  <strong>410 million copies</strong>.
-                </li>
-
-                <li>
-                  <strong>North America</strong> accounted for about
-                  <strong>52.8%</strong> of sales in the selected
-                  period.
-                </li>
-              </ul>
-
-              <h4>Metric definitions</h4>
-
-              <ul>
-                <li>
-                  <strong>Total Sales:</strong>
-                  Sum of worldwide sales, in millions of copies, for
-                  games released in the selected years.
-                </li>
-
-                <li>
-                  <strong>Top Genre:</strong>
-                  The genre with the highest total sales in the
-                  selected period.
-                </li>
-
-                <li>
-                  <strong>North America share:</strong>
-                  North America sales divided by worldwide sales in
-                  the selected period.
-                </li>
-              </ul>
-            </div>
-          </details>
-        </article>
-      </div>
-    </section>
-
-    <section id="about" aria-labelledby="about-title">
-      <div class="container about-layout">
-        <div>
-          <p class="eyebrow">About me</p>
-
-          <h2 class="section-title" id="about-title">
-            Clear analysis. Meaningful insights.
-          </h2>
-
-          <p>
-            I'm Muhammad Nasibli, and I'm building a portfolio
-            focused on data analysis and business intelligence.
-          </p>
-
-          <p>
-            Through personal projects, I explore business questions,
-            define useful metrics, and present findings through
-            clear visualizations.
-          </p>
-        </div>
-
-        <div class="focus-panel">
-          <h3>Current focus</h3>
-
-          <ul>
-            <li>Data preparation and analysis using R and SQL</li>
-            <li>Interactive dashboards with Tableau</li>
-            <li>Sales and delivery performance analysis</li>
-            <li>KPI definitions and interpretation</li>
-            <li>Communicating findings clearly</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="contact" aria-labelledby="contact-title">
-      <div class="container">
-        <p class="eyebrow">Get in touch</p>
-
-        <h2 class="section-title" id="contact-title">
-          Let's connect.
-        </h2>
-
-        <p>
-          Interested in my work or want to discuss an opportunity?
-          Reach out through any of the channels below.
-        </p>
-
-        <div class="contact-buttons">
-          <a
-            class="button"
-            href="https://t.me/muhammadnasibli"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Telegram
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <a
-            class="button"
-            href="https://wa.me/994555550111"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            WhatsApp
-            <span aria-hidden="true">↗</span>
-          </a>
-
-          <a
-            class="button"
-            href="mailto:muhammednesibli777@gmail.com"
-          >
-            Email
-          </a>
-
-          <a
-            class="button outline"
-            href="https://github.com/muhammadnasibli"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            GitHub
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-
-        <ul class="contact-details">
-          <li>
-            Telegram:
-            <a
-              href="https://t.me/muhammadnasibli"
-              target="_blank"
-              rel="noopener noreferrer"
-            >@muhammadnasibli</a>
-          </li>
-          <li>
-            Email:
-            <a href="mailto:muhammednesibli777@gmail.com">muhammednesibli777@gmail.com</a>
-          </li>
-          <li>
-            Phone / WhatsApp: +994 55 555 01 11
-          </li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="container footer-content">
-      <span>© Muhammad Nasibli</span>
-      <a href="#home">Back to top ↑</a>
-    </div>
-  </footer>
-</body>
-</html>
+                <span class="tag">
