@@ -1599,5 +1599,13 @@
       <a href="#home">Back to top ↑</a>
     </div>
   </footer>
+  <script>
+  window.addEventListener('load', function () {
+    if (location.hash) {
+      var el = document.querySelector(location.hash);
+      if (el) el.scrollIntoView({ behavior: 'instant' });
+    }
+  });
+</script>
 </body>
 </html>
