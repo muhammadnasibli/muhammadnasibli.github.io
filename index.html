@@ -6,7 +6,7 @@
 
   <meta
     name="description"
-    content="Muhammad Nasibli — Data Analyst and Business Intelligence Analyst. Explore projects using R, SQL, and Tableau."
+    content="Muhammad Nasibli — Data Analyst and Business Intelligence Analyst. Explore projects using R, SQL, Tableau, and Excel."
   >
 
   <title>My Portfolio</title>
@@ -658,7 +658,7 @@
     <section id="projects" aria-labelledby="projects-title">
       <div class="container">
         <h2 class="section-title" id="projects-title">
-          From data to insight.
+          From data to insight
         </h2>
 
         <p class="section-description">
@@ -666,7 +666,592 @@
           data preparation, analysis, and interactive visualizations.
         </p>
 
-        <article class="project" id="airbnb" aria-labelledby="airbnb-title">
+        <article class="project" id="olist" aria-labelledby="olist-title">
+          <div class="project-overview">
+            <div class="project-preview">
+              <span class="preview-label">
+                Project snapshot
+              </span>
+
+              <h3>Olist Sales &amp; Delivery Overview</h3>
+
+              <div class="metrics">
+                <div class="metric">
+                  <span>Total sales · excluding freight</span>
+                  <strong>2,981,759</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Delivered orders</span>
+                  <strong>21,931</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Late delivery rate</span>
+                  <strong>3.50%</strong>
+                </div>
+              </div>
+
+              <p class="period">
+                Selected order purchase period: Jan–Aug 2017
+              </p>
+            </div>
+
+            <div class="project-content">
+              <p class="eyebrow">
+                Featured project · R, SQL &amp; Tableau
+              </p>
+
+              <h3 id="olist-title">
+                Olist Sales &amp; Delivery Analysis
+              </h3>
+
+              <p>
+                An interactive dashboard examining monthly sales,
+                sales by state, and delivery performance for
+                delivered orders.
+              </p>
+
+              <p>
+                Data prepared using SQL within R and visualized
+                in Tableau. Select a state in the interactive
+                dashboard to filter the charts and KPIs.
+              </p>
+
+              <p class="data-line">
+                <strong>Data:</strong> Olist Brazilian E-Commerce
+                Public Dataset (Kaggle) — real, anonymised
+                marketplace orders.
+              </p>
+
+              <div class="tags" aria-label="Project topics">
+                <span class="tag">R</span>
+                <span class="tag">SQL</span>
+                <span class="tag">Tableau</span>
+                <span class="tag">Data Preparation</span>
+                <span class="tag">Data Visualization</span>
+                <span class="tag">Sales Analysis</span>
+              </div>
+
+              <div class="buttons">
+                <a
+                  class="button"
+                  href="https://public.tableau.com/app/profile/muhammed.nesibli/viz/OlistSalesDeliveryOverview2017/Dashboard1"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open Interactive Dashboard
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+
+              <p class="link-note">
+                Opens Tableau Public in a new tab.
+              </p>
+            </div>
+          </div>
+
+          <div class="dashboard-section">
+            <h3 class="dashboard-heading">
+              Dashboard preview
+            </h3>
+
+            <figure class="dashboard-figure">
+              <a
+                href="Olist%20Dashboard%20Image.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the Olist dashboard image in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="Olist%20Dashboard%20Image.png"
+                  alt="Olist sales and delivery dashboard for January to August 2017, showing sales KPIs, monthly sales trends, sales by state, and delivery performance."
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                January–August 2017 · Static preview.
+                Click the image to view it in full size in a new tab,
+                or use the button above to explore the interactive
+                dashboard.
+              </figcaption>
+            </figure>
+          </div>
+
+          <details>
+            <summary>
+              View project details and findings
+            </summary>
+
+            <div class="case-study">
+              <h4>Business question</h4>
+
+              <p>
+                How did sales vary across the selected months and
+                states, and how frequently did delivered orders
+                arrive later than estimated?
+              </p>
+
+              <h4>About the data</h4>
+
+              <p>
+                The project uses the
+                <strong>Brazilian E-Commerce Public Dataset by
+                Olist</strong>, a <strong>real, anonymised</strong>
+                open dataset published on Kaggle. It contains
+                information on roughly
+                <strong>100,000 orders from 2016 to 2018</strong>
+                placed at multiple marketplaces in Brazil.
+              </p>
+
+              <p>
+                Each order can be viewed from several angles: order
+                status, product price, payment, freight, delivery
+                dates, customer location, product attributes, and
+                customer reviews. The data is split across several
+                related tables, such as orders, order items,
+                customers, and products.
+              </p>
+
+              <p>
+                <strong>Source:</strong>
+                <a
+                  href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Kaggle — Brazilian E-Commerce Public Dataset by
+                  Olist
+                </a>
+                (provided by Olist, licensed under CC BY-NC-SA 4.0,
+                used here for non-commercial portfolio purposes).
+              </p>
+
+              <h4>Data Preparation · R &amp; SQL</h4>
+
+              <div class="preparation-note">
+                <p>
+                  Before building the Tableau dashboard, I used
+                  <strong>SQL within R</strong> to query and prepare
+                  the data for analysis. I focused on
+                  <strong>delivered orders</strong> and defined
+                  consistent sales and delivery metrics.
+                </p>
+
+                <p>
+                  Product sales were calculated
+                  <strong>excluding freight</strong>.
+                  Orders with unknown delivery dates were
+                  <strong>retained in the total order count</strong>
+                  but excluded from the
+                  <strong>late-delivery calculation</strong>.
+                  The prepared dataset was then exported for
+                  visualization in Tableau.
+                </p>
+              </div>
+
+              <h4>Dashboard scope</h4>
+
+              <p>
+                The analysis focuses on delivered orders placed
+                between January 1 and August 31, 2017. All dashboard
+                charts and KPIs use the same selected period.
+              </p>
+
+              <h4>Key findings</h4>
+
+              <ul>
+                <li>
+                  Monthly sales increased overall, rising from
+                  <strong>approximately 112K in January</strong> to
+                  <strong>543K in August</strong>, with declines
+                  in April and June.
+                </li>
+
+                <li>
+                  <strong>SP</strong> had the highest sales among
+                  the displayed states, followed by
+                  <strong>RJ and MG</strong>.
+                </li>
+
+                <li>
+                  Of <strong>21,931 delivered orders</strong>,
+                  <strong>21,162 were on time</strong>,
+                  <strong>768 were late</strong>, and
+                  <strong>one had an unknown delivery date</strong>.
+                  The late delivery rate was <strong>3.50%</strong>.
+                </li>
+              </ul>
+
+              <h4>Metric definitions</h4>
+
+              <ul>
+                <li>
+                  <strong>Total Sales:</strong>
+                  Sum of product prices for delivered orders in
+                  the selected purchase period, excluding freight.
+                </li>
+
+                <li>
+                  <strong>Delivered Orders:</strong>
+                  Number of unique delivered orders placed during
+                  the selected period.
+                </li>
+
+                <li>
+                  <strong>Late Delivery Rate:</strong>
+                  Late orders divided by delivered orders with
+                  known delivery dates. Orders with unknown
+                  delivery dates are excluded from the denominator.
+                </li>
+              </ul>
+            </div>
+          </details>
+        </article>
+
+        <article class="project" id="bike-sales-excel" aria-labelledby="bike-title" style="margin-top: 32px;">
+          <div class="project-overview">
+            <div class="project-preview">
+              <span class="preview-label">Project snapshot</span>
+
+              <h3>Bike Sales Dashboard</h3>
+
+              <div class="metrics">
+                <div class="metric">
+                  <span>Customer records after cleaning</span>
+                  <strong>1,000</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Duplicate rows removed</span>
+                  <strong>26</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Customers who purchased a bike</span>
+                  <strong>48.1%</strong>
+                </div>
+              </div>
+
+              <p class="period">
+                Excel · Pivot tables and slicers
+              </p>
+            </div>
+
+            <div class="project-content">
+              <p class="eyebrow">Featured project · Excel</p>
+
+              <h3 id="bike-title">Bike Sales Dashboard</h3>
+
+              <p>
+                An interactive Excel dashboard that compares customers
+                who bought a bike with those who did not, by income,
+                age bracket and commute distance. Slicers filter all
+                charts by marital status, region and education.
+              </p>
+
+              <div class="tags" aria-label="Project topics">
+                <span class="tag">Excel</span>
+                <span class="tag">Pivot Tables</span>
+                <span class="tag">Slicers</span>
+                <span class="tag">Data Preparation</span>
+                <span class="tag">Data Visualization</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-section">
+            <h3 class="dashboard-heading">Dashboard preview</h3>
+
+            <figure class="dashboard-figure">
+              <a
+                href="bike_sales_dashboard.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the Bike Sales dashboard image in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="bike_sales_dashboard.png"
+                  alt="Bike Sales dashboard in Excel with slicers for marital status, region and education, a column chart of average income by gender, and line charts of purchases by age bracket and commute distance."
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                Static preview. Click the image to view it in full
+                size in a new tab.
+              </figcaption>
+            </figure>
+          </div>
+
+          <details>
+            <summary>
+              View project details and findings
+            </summary>
+
+            <div class="case-study">
+              <h4>Business question</h4>
+
+              <p>
+                Which customer characteristics, such as income, age
+                and commute distance, are linked to buying a bike,
+                and which customer groups should a bike seller target?
+              </p>
+
+              <h4>Data preparation</h4>
+
+              <div class="preparation-note">
+                <p>
+                  The raw sheet had <strong>1,026 customer records</strong>.
+                  I removed <strong>26 duplicate rows</strong>, which
+                  left <strong>1,000 records</strong>. I also added an
+                  <strong>Age Brackets</strong> column: Adolescent
+                  (25–30), Middle Age (31–54) and Old (55+).
+                </p>
+
+                <p>
+                  I then built <strong>3 pivot tables</strong> and
+                  linked them to charts and slicers on one dashboard.
+                </p>
+              </div>
+
+              <h4>Dashboard views</h4>
+
+              <ul>
+                <li>
+                  <strong>Avg Income Per Purchase:</strong>
+                  average income by gender for buyers and non-buyers.
+                </li>
+
+                <li>
+                  <strong>Customer Age Brackets:</strong>
+                  number of buyers and non-buyers in each age bracket.
+                </li>
+
+                <li>
+                  <strong>Customer Commute:</strong>
+                  number of buyers and non-buyers by commute distance.
+                </li>
+              </ul>
+
+              <h4>Key findings</h4>
+
+              <ul>
+                <li>
+                  <strong>481 of 1,000 customers (48.1%)</strong>
+                  bought a bike.
+                </li>
+
+                <li>
+                  Buyers earn more on average:
+                  <strong>57,963</strong> against
+                  <strong>54,875</strong> for non-buyers. The gap is
+                  <strong>3,875</strong> for women (57,908 vs 54,033)
+                  and <strong>2,663</strong> for men (57,988 vs 55,325).
+                </li>
+
+                <li>
+                  Middle-age customers are the strongest group:
+                  <strong>383 of 701 (54.6%)</strong> bought a bike.
+                  The rate is <strong>35.5%</strong> for ages 25–30
+                  and only <strong>31.2%</strong> for ages 55 and over.
+                </li>
+
+                <li>
+                  Buying drops with commute distance.
+                  <strong>58.6%</strong> of customers with a 2–5 mile
+                  commute and <strong>54.6%</strong> with a 0–1 mile
+                  commute bought a bike, against
+                  <strong>29.7%</strong> (33 of 111) for those with
+                  more than 10 miles.
+                </li>
+              </ul>
+
+              <p>
+                These are descriptive comparisons from the dashboard.
+                I did not run statistical tests on them.
+              </p>
+            </div>
+          </details>
+        </article>
+
+        <article class="project" id="data-cleaning-r" aria-labelledby="clean-title" style="margin-top: 32px;">
+          <div class="project-overview">
+            <div class="project-preview">
+              <span class="preview-label">Project snapshot</span>
+
+              <h3>Data Cleaning in R</h3>
+
+              <div class="metrics">
+                <div class="metric">
+                  <span>Raw data</span>
+                  <strong>1 text column</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Cleaned data</span>
+                  <strong>4 columns</strong>
+                </div>
+
+                <div class="metric">
+                  <span>Date format</span>
+                  <strong>YYYY-MM-DD</strong>
+                </div>
+              </div>
+
+              <p class="period">
+                Data cleaning in R
+              </p>
+            </div>
+
+            <div class="project-content">
+              <p class="eyebrow">Featured project · R</p>
+
+              <h3 id="clean-title">Data Cleaning in R</h3>
+
+              <p>
+                Cleaned a raw text column that mixed time, date,
+                weekday and energy readings, and split it into four
+                structured columns ready for analysis.
+              </p>
+
+              <div class="tags" aria-label="Project topics">
+                <span class="tag">R</span>
+                <span class="tag">Data Cleaning</span>
+                <span class="tag">gsub</span>
+                <span class="tag">substr</span>
+                <span class="tag">lubridate</span>
+                <span class="tag">DataExplorer</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="dashboard-section">
+            <h3 class="dashboard-heading">Before and after</h3>
+
+            <figure class="dashboard-figure">
+              <a
+                href="before_after_data_cleaning.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the before and after image in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="before_after_data_cleaning.png"
+                  alt="Before and after comparison: a single raw text column on top and the cleaned four-column table below."
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                Raw data compared with cleaned data (first 10 rows).
+                Click the image to view it in full size.
+              </figcaption>
+            </figure>
+
+            <figure class="dashboard-figure" style="margin-top: 24px;">
+              <a
+                href="rawdata.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the raw data screenshot in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="rawdata.png"
+                  alt="Raw data in R: a single column X1 with text such as '3 PM Mon 24th-Mar-2014___0.384 kwh', including underscores and inconsistent spacing and date formats."
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                Before: one text column with underscores, inconsistent
+                spacing, and mixed date formats.
+              </figcaption>
+            </figure>
+
+            <figure class="dashboard-figure" style="margin-top: 24px;">
+              <a
+                href="afterdatacleaning.png"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Open the cleaned data screenshot in full size in a new tab"
+              >
+                <img
+                  class="dashboard-image"
+                  src="afterdatacleaning.png"
+                  alt="Cleaned data in R with four columns: saat, tarix, həftə_günü and enerji_sərfiyyatı."
+                >
+              </a>
+
+              <figcaption class="dashboard-caption">
+                After: four columns for time, date, weekday, and
+                energy use.
+              </figcaption>
+            </figure>
+          </div>
+
+          <details>
+            <summary>
+              View cleaning steps
+            </summary>
+
+            <div class="case-study">
+              <h4>Problem</h4>
+
+              <p>
+                Each record was stored as one text string combining
+                the time, date, weekday, and energy reading, with
+                stray underscores, inconsistent spacing, ordinal
+                suffixes (24th, 23rd), and some rows missing the
+                weekday.
+              </p>
+
+              <h4>What I did</h4>
+
+              <ul>
+                <li>
+                  Removed unwanted characters and spaces with
+                  <strong>gsub()</strong>.
+                </li>
+
+                <li>
+                  Split the text into separate fields with
+                  <strong>substr()</strong>.
+                </li>
+
+                <li>
+                  Converted the date text to a proper date with
+                  <strong>dmy()</strong>.
+                </li>
+
+                <li>
+                  Checked for missing values with
+                  <strong>plot_missing()</strong>. NA values made up
+                  a very small share of the data, so I removed them
+                  with <strong>na.omit()</strong>.
+                </li>
+
+                <li>
+                  Renamed the columns to
+                  <strong>saat, tarix, həftə_günü</strong> and
+                  <strong>enerji_sərfiyyatı</strong>.
+                </li>
+              </ul>
+
+              <h4>Result</h4>
+
+              <p>
+                A clean four-column table with dates in
+                <strong>YYYY-MM-DD</strong> format and a weekday
+                shown for every row, including rows where the raw
+                text had none.
+              </p>
+            </div>
+          </details>
+        </article>
+
+        <article class="project" id="airbnb" aria-labelledby="airbnb-title" style="margin-top: 32px;">
           <div class="project-overview">
             <div class="project-preview">
               <span class="preview-label">Project snapshot</span>
@@ -733,7 +1318,6 @@
                   class="dashboard-image"
                   src="AirBnB%20Project.jpg"
                   alt="Airbnb dashboard showing average price per bedroom, the number of listings by bedroom count, average price by zipcode with a map, and weekly revenue for 2016."
-                  
                 >
               </a>
 
@@ -834,430 +1418,7 @@
           </details>
         </article>
 
-        <article class="project" id="data-cleaning-r" aria-labelledby="clean-title" style="margin-top: 32px;">
-          <div class="project-overview">
-            <div class="project-preview">
-              <span class="preview-label">Project snapshot</span>
-
-              <h3>Data Cleaning in R</h3>
-
-              <div class="metrics">
-                <div class="metric">
-                  <span>Raw data</span>
-                  <strong>1 text column</strong>
-                </div>
-
-                <div class="metric">
-                  <span>Cleaned data</span>
-                  <strong>4 columns</strong>
-                </div>
-
-                <div class="metric">
-                  <span>Date format</span>
-                  <strong>YYYY-MM-DD</strong>
-                </div>
-              </div>
-
-              <p class="period">
-                Data cleaning in R
-              </p>
-            </div>
-
-            <div class="project-content">
-              <p class="eyebrow">Featured project · R</p>
-
-              <h3 id="clean-title">Data Cleaning in R</h3>
-
-              <p>
-                Cleaned a raw text column that mixed time, date,
-                weekday and energy readings, and split it into four
-                structured columns ready for analysis.
-              </p>
-
-              <div class="tags" aria-label="Project topics">
-                <span class="tag">R</span>
-                <span class="tag">Data Cleaning</span>
-                <span class="tag">gsub</span>
-                <span class="tag">substr</span>
-                <span class="tag">lubridate</span>
-                <span class="tag">DataExplorer</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="dashboard-section">
-            <h3 class="dashboard-heading">Before and after</h3>
-
-            <figure class="dashboard-figure">
-              <a
-                href="before_after_data_cleaning.png"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the before and after image in full size in a new tab"
-              >
-                <img
-                  class="dashboard-image"
-                  src="before_after_data_cleaning.png"
-                  alt="Before and after comparison: a single raw text column on top and the cleaned four-column table below."
-        
-                >
-              </a>
-
-              <figcaption class="dashboard-caption">
-                Raw data compared with cleaned data (first 10 rows).
-                Click the image to view it in full size.
-              </figcaption>
-            </figure>
-
-            <figure class="dashboard-figure" style="margin-top: 24px;">
-              <a
-                href="rawdata.png"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the raw data screenshot in full size in a new tab"
-              >
-                <img
-                  class="dashboard-image"
-                  src="rawdata.png"
-                  alt="Raw data in R: a single column X1 with text such as '3 PM Mon 24th-Mar-2014___0.384 kwh', including underscores and inconsistent spacing and date formats."
-                  
-                >
-              </a>
-
-              <figcaption class="dashboard-caption">
-                Before: one text column with underscores, inconsistent
-                spacing, and mixed date formats.
-              </figcaption>
-            </figure>
-
-            <figure class="dashboard-figure" style="margin-top: 24px;">
-              <a
-                href="afterdatacleaning.png"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the cleaned data screenshot in full size in a new tab"
-              >
-                <img
-                  class="dashboard-image"
-                  src="afterdatacleaning.png"
-                  alt="Cleaned data in R with four columns: saat, tarix, həftə_günü and enerji_sərfiyyatı."
-                  
-                >
-              </a>
-
-              <figcaption class="dashboard-caption">
-                After: four columns for time, date, weekday, and
-                energy use.
-              </figcaption>
-            </figure>
-          </div>
-
-          <details>
-            <summary>
-              View cleaning steps
-            </summary>
-
-            <div class="case-study">
-              <h4>Problem</h4>
-
-              <p>
-                Each record was stored as one text string combining
-                the time, date, weekday, and energy reading, with
-                stray underscores, inconsistent spacing, ordinal
-                suffixes (24th, 23rd), and some rows missing the
-                weekday.
-              </p>
-
-              <h4>What I did</h4>
-
-              <ul>
-                <li>
-                  Removed unwanted characters and spaces with
-                  <strong>gsub()</strong>.
-                </li>
-
-                <li>
-                  Split the text into separate fields with
-                  <strong>substr()</strong>.
-                </li>
-
-                <li>
-                  Converted the date text to a proper date with
-                  <strong>dmy()</strong>.
-                </li>
-
-                <li>
-                  Checked for missing values with
-                  <strong>plot_missing()</strong>. NA values made up
-                  a very small share of the data, so I removed them
-                  with <strong>na.omit()</strong>.
-                </li>
-
-                <li>
-                  Renamed the columns to
-                  <strong>saat, tarix, həftə_günü</strong> and
-                  <strong>enerji_sərfiyyatı</strong>.
-                </li>
-              </ul>
-
-              <h4>Result</h4>
-
-              <p>
-                A clean four-column table with dates in
-                <strong>YYYY-MM-DD</strong> format and a weekday
-                shown for every row, including rows where the raw
-                text had none.
-              </p>
-            </div>
-          </details>
-        </article>
-
-        <article class="project" id="olist" aria-labelledby="olist-title" style="margin-top: 32px;">
-          <div class="project-overview">
-            <div class="project-preview">
-              <span class="preview-label">
-                Project snapshot
-              </span>
-
-              <h3>Olist Sales & Delivery Overview</h3>
-
-              <div class="metrics">
-                <div class="metric">
-                  <span>Total sales · excluding freight</span>
-                  <strong>2,981,759</strong>
-                </div>
-
-                <div class="metric">
-                  <span>Delivered orders</span>
-                  <strong>21,931</strong>
-                </div>
-
-                <div class="metric">
-                  <span>Late delivery rate</span>
-                  <strong>3.50%</strong>
-                </div>
-              </div>
-
-              <p class="period">
-                Selected order purchase period: Jan–Aug 2017
-              </p>
-            </div>
-
-            <div class="project-content">
-              <p class="eyebrow">
-                Featured project · R, SQL & Tableau
-              </p>
-
-              <h3 id="olist-title">
-                Olist Sales & Delivery Analysis
-              </h3>
-
-              <p>
-                An interactive dashboard examining monthly sales,
-                sales by state, and delivery performance for
-                delivered orders.
-              </p>
-
-              <p>
-                Data prepared using SQL within R and visualized
-                in Tableau. Select a state in the interactive
-                dashboard to filter the charts and KPIs.
-              </p>
-
-              <p class="data-line">
-                <strong>Data:</strong> Olist Brazilian E-Commerce
-                Public Dataset (Kaggle) — real, anonymised
-                marketplace orders.
-              </p>
-
-              <div class="tags" aria-label="Project topics">
-                <span class="tag">R</span>
-                <span class="tag">SQL</span>
-                <span class="tag">Tableau</span>
-                <span class="tag">Data Preparation</span>
-                <span class="tag">Data Visualization</span>
-                <span class="tag">Sales Analysis</span>
-              </div>
-
-              <div class="buttons">
-                <a
-                  class="button"
-                  href="https://public.tableau.com/app/profile/muhammed.nesibli/viz/OlistSalesDeliveryOverview2017/Dashboard1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Open Interactive Dashboard
-                  <span aria-hidden="true">↗</span>
-                </a>
-              </div>
-
-              <p class="link-note">
-                Opens Tableau Public in a new tab.
-              </p>
-            </div>
-          </div>
-
-          <div class="dashboard-section">
-            <h3 class="dashboard-heading">
-              Dashboard preview
-            </h3>
-
-            <figure class="dashboard-figure">
-              <a
-                href="Olist%20Dashboard%20Image.png"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Open the Olist dashboard image in full size in a new tab"
-              >
-                <img
-                  class="dashboard-image"
-                  src="Olist%20Dashboard%20Image.png"
-                  alt="Olist sales and delivery dashboard for January to August 2017, showing sales KPIs, monthly sales trends, sales by state, and delivery performance."
-                
-                >
-              </a>
-
-              <figcaption class="dashboard-caption">
-                January–August 2017 · Static preview.
-                Click the image to view it in full size in a new tab,
-                or use the button above to explore the interactive
-                dashboard.
-              </figcaption>
-            </figure>
-          </div>
-
-          <details>
-            <summary>
-              View project details and findings
-            </summary>
-
-            <div class="case-study">
-              <h4>Business question</h4>
-
-              <p>
-                How did sales vary across the selected months and
-                states, and how frequently did delivered orders
-                arrive later than estimated?
-              </p>
-
-              <h4>About the data</h4>
-
-              <p>
-                The project uses the
-                <strong>Brazilian E-Commerce Public Dataset by
-                Olist</strong>, a <strong>real, anonymised</strong>
-                open dataset published on Kaggle. It contains
-                information on roughly
-                <strong>100,000 orders from 2016 to 2018</strong>
-                placed at multiple marketplaces in Brazil.
-              </p>
-
-              <p>
-                Each order can be viewed from several angles: order
-                status, product price, payment, freight, delivery
-                dates, customer location, product attributes, and
-                customer reviews. The data is split across several
-                related tables, such as orders, order items,
-                customers, and products.
-              </p>
-
-              <p>
-                <strong>Source:</strong>
-                <a
-                  href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Kaggle — Brazilian E-Commerce Public Dataset by
-                  Olist
-                </a>
-                (provided by Olist, licensed under CC BY-NC-SA 4.0,
-                used here for non-commercial portfolio purposes).
-              </p>
-
-              <h4>Data Preparation · R & SQL</h4>
-
-              <div class="preparation-note">
-                <p>
-                  Before building the Tableau dashboard, I used
-                  <strong>SQL within R</strong> to query and prepare
-                  the data for analysis. I focused on
-                  <strong>delivered orders</strong> and defined
-                  consistent sales and delivery metrics.
-                </p>
-
-                <p>
-                  Product sales were calculated
-                  <strong>excluding freight</strong>.
-                  Orders with unknown delivery dates were
-                  <strong>retained in the total order count</strong>
-                  but excluded from the
-                  <strong>late-delivery calculation</strong>.
-                  The prepared dataset was then exported for
-                  visualization in Tableau.
-                </p>
-              </div>
-
-              <h4>Dashboard scope</h4>
-
-              <p>
-                The analysis focuses on delivered orders placed
-                between January 1 and August 31, 2017. All dashboard
-                charts and KPIs use the same selected period.
-              </p>
-
-              <h4>Key findings</h4>
-
-              <ul>
-                <li>
-                  Monthly sales increased overall, rising from
-                  <strong>approximately 112K in January</strong> to
-                  <strong>543K in August</strong>, with declines
-                  in April and June.
-                </li>
-
-                <li>
-                  <strong>SP</strong> had the highest sales among
-                  the displayed states, followed by
-                  <strong>RJ and MG</strong>.
-                </li>
-
-                <li>
-                  Of <strong>21,931 delivered orders</strong>,
-                  <strong>21,162 were on time</strong>,
-                  <strong>768 were late</strong>, and
-                  <strong>one had an unknown delivery date</strong>.
-                  The late delivery rate was <strong>3.50%</strong>.
-                </li>
-              </ul>
-
-              <h4>Metric definitions</h4>
-
-              <ul>
-                <li>
-                  <strong>Total Sales:</strong>
-                  Sum of product prices for delivered orders in
-                  the selected purchase period, excluding freight.
-                </li>
-
-                <li>
-                  <strong>Delivered Orders:</strong>
-                  Number of unique delivered orders placed during
-                  the selected period.
-                </li>
-
-                <li>
-                  <strong>Late Delivery Rate:</strong>
-                  Late orders divided by delivered orders with
-                  known delivery dates. Orders with unknown
-                  delivery dates are excluded from the denominator.
-                </li>
-              </ul>
-            </div>
-          </details>
-        </article>
-
-        <article class="project" aria-labelledby="vg-title" style="margin-top: 32px;">
+        <article class="project" id="video-game-sales" aria-labelledby="vg-title" style="margin-top: 32px;">
           <div class="project-overview">
             <div class="project-preview">
               <span class="preview-label">Project snapshot</span>
@@ -1344,7 +1505,6 @@
                   class="dashboard-image"
                   src="VideoGameSalesExplorer.png"
                   alt="Video game sales dashboard for 2000 to 2005, showing sales by release year, genre, and region."
-                
                 >
               </a>
 
@@ -1510,8 +1670,8 @@
           <h3>Current focus</h3>
 
           <ul>
-            <li>Data preparation and analysis using R and SQL</li>
-            <li>Interactive dashboards with Tableau</li>
+            <li>Data preparation and analysis using R, SQL, and Excel</li>
+            <li>Interactive dashboards with Tableau and Excel</li>
             <li>Sales and delivery performance analysis</li>
             <li>KPI definitions and interpretation</li>
             <li>Communicating findings clearly</li>
@@ -1599,13 +1759,14 @@
       <a href="#home">Back to top ↑</a>
     </div>
   </footer>
+
   <script>
-  window.addEventListener('load', function () {
-    if (location.hash) {
-      var el = document.querySelector(location.hash);
-      if (el) el.scrollIntoView({ behavior: 'instant' });
-    }
-  });
-</script>
+    window.addEventListener('load', function () {
+      if (location.hash) {
+        var el = document.querySelector(location.hash);
+        if (el) el.scrollIntoView({ behavior: 'instant' });
+      }
+    });
+  </script>
 </body>
 </html>
