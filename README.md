@@ -3,7 +3,6 @@
 Data Analyst and Business Intelligence Analyst. I turn data into clear insights through analysis, visualization, and business intelligence.
 
 **🌐 Live portfolio:** https://muhammadnasibli.github.io/
-**📄 CV:** [MuhammadNasibliResume.pdf](MuhammadNasibliResume.pdf)
 
 ## Tools
 
