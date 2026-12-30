@@ -33,7 +33,7 @@ Each project on the website includes the business question, data, metric definit
 - Dashboard screenshots (`.png`, `.jpg`)
 - `Bike-Sales-Dashboard.xlsx`: Excel dashboard with slicers
 - `Olist Sales & Delivery Overview 2017.twb`: Tableau workbook
-- `MuhammadNasibliResume.pdf`: my CV
+
 
 ## Contact
 
